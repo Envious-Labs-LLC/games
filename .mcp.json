@@ -1,8 +1,8 @@
 {
   "mcpServers": {
     "unity-mcp": {
-      "command": "/Users/m4pro_sv/Developer/Games/.claude/scripts/unity-mcp-relay",
-      "args": ["--name", "Games Studio"]
+      "command": "/Users/m4pro_sv/.unity/bin/unity",
+      "args": ["mcp"]
     },
     "blend-ai": {
       "command": "/Users/m4pro_sv/.local/bin/uv",
