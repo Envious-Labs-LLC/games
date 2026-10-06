@@ -2,11 +2,22 @@
   "mcpServers": {
     "unity-mcp": {
       "command": "/Users/m4pro_sv/.unity/bin/unity",
-      "args": ["mcp"]
+      "args": [
+        "mcp"
+      ]
     },
     "blend-ai": {
       "command": "/Users/m4pro_sv/.local/bin/uv",
-      "args": ["run", "--directory", "/Users/m4pro_sv/.local/share/mcp/blend-ai", "blend-ai"]
+      "args": [
+        "run",
+        "--directory",
+        "/Users/m4pro_sv/.local/share/mcp/blend-ai",
+        "blend-ai"
+      ]
+    },
+    "unity-issue-tracker": {
+      "type": "http",
+      "url": "https://issuetracker-mcp.unity.com/mcp"
     }
   }
 }
