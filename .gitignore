@@ -63,3 +63,5 @@ test-results/
 /games/the-long-quiet/
 # Last Hearth, the Unity survivor settlement proof. Own private repo, own history.
 /games/last-hearth/
+# Qwen Last Hearth, single-file Three.js browser siege experiment authored via local Qwen4 35B-A3B. Own local repo, own history.
+/games/Qwen Last Hearth/
